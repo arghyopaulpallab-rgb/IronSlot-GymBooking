@@ -1,0 +1,88 @@
+:root {
+    --bg-main: #0b0f17;
+    --bg-card: #131a26;
+    --bg-elevated: #1a2436;
+    --text-main: #f3f6fb;
+    --text-muted: #9aa6bc;
+    --accent: #38bdf8;
+    --accent-strong: #0284c7;
+    --border-subtle: rgba(255, 255, 255, 0.09);
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.navbar {
+    background-color: rgba(11, 15, 23, 0.92) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, rgba(2, 132, 199, 0.22), rgba(19, 26, 38, 0.95));
+    border: 1px solid var(--border-subtle);
+    border-radius: 16px;
+}
+
+.slot-card,
+.coach-card,
+.surface-card {
+    background-color: var(--bg-card);
+    color: var(--text-main);
+    border: 1px solid var(--border-subtle);
+    border-radius: 14px;
+    transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.slot-card:hover,
+.coach-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(56, 189, 248, 0.45);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+.form-control,
+.form-select {
+    background-color: var(--bg-elevated);
+    color: var(--text-main);
+    border: 1px solid var(--border-subtle);
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: var(--bg-elevated);
+    color: var(--text-main);
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.18);
+}
+
+.form-control::placeholder {
+    color: var(--text-muted);
+}
+
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+.fee-pill {
+    background-color: rgba(56, 189, 248, 0.12);
+    color: var(--accent);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 999px;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.loading-overlay {
+    display: none;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.loading-overlay.is-active {
+    display: inline-flex;
+}
